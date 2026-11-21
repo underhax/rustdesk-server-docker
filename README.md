@@ -125,7 +125,7 @@ Generate a canonical keypair directly into `/home/rustdesk/secrets` using the co
 
 ```bash
 sudo docker run --rm -v /home/rustdesk/secrets:/secrets \
-  ghcr.io/underhax/rustdesk-server-docker:latest keygen
+  ghcr.io/underhax/rustdesk-server:latest keygen
 ```
 
 > **Note:** The keypair (`id_ed25519` and `id_ed25519.pub`) is generated and saved automatically, and the public key string is printed to the console for client configuration. If migrating from an existing RustDesk server, copy existing `id_ed25519` and `id_ed25519.pub` files directly to `/home/rustdesk/secrets/`.

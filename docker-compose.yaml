@@ -2,7 +2,7 @@ name: rustdesk
 
 services:
   hbbr:
-    image: ghcr.io/underhax/rustdesk-server-docker:${RUSTDESK_VERSION:-latest}
+    image: ghcr.io/underhax/rustdesk-server:${RUSTDESK_VERSION:-latest}
     container_name: hbbr
     hostname: hbbr
     restart: unless-stopped
@@ -48,7 +48,7 @@ services:
         max-file: "3"
 
   hbbs:
-    image: ghcr.io/underhax/rustdesk-server-docker:${RUSTDESK_VERSION:-latest}
+    image: ghcr.io/underhax/rustdesk-server:${RUSTDESK_VERSION:-latest}
     container_name: hbbs
     hostname: hbbs
     restart: unless-stopped
