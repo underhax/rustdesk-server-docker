@@ -1,3 +1,3 @@
 module github.com/underhax/rustdesk-server-docker
 
-go 1.27.4
+go 1.27.5
